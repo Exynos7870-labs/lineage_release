@@ -1,0 +1,13 @@
+{
+  "response": [
+    {
+      "datetime": 1796742437,
+      "filename": "lineage-22.2-20261208-UNOFFICIAL-a6lte.zip",
+      "id": "7f6dfcf8d79d03b2a9f53bb0ea8af7fefc66acf0172af82550eb934c98d472d9",
+      "romtype": "UNOFFICIAL",
+      "size": 936537602,
+      "url": "https://github.com/Exynos7870-labs/lineage_release/releases/download/a6lte-22_R1/lineage-22.2-20261208-UNOFFICIAL-a6lte.zip",
+      "version": "22.2"
+    }
+  ]
+}
