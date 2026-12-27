@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1798281911,
+    "datetime": 1798366250,
     "files": [
       {
-        "filename": "lineage-24.0-20261226-UNOFFICIAL-a3y17lte.zip",
+        "filename": "lineage-24.0-20261227-UNOFFICIAL-a3y17lte.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:360,metadata.pb:497:277",
-        "sha256": "b3176cf1e46a615d638143623366bde1158d3505b055cecea153b2b8b1e6da6d",
-        "size": 1055820446,
-        "url": "https://github.com/Exynos7870-labs/lineage_release/releases/download/a3y17lte-24_R1/lineage-24.0-20261226-UNOFFICIAL-a3y17lte.zip"
+        "sha256": "2a67b6b07c169f4b68e014cfc440a51201341ff7ef4a93ad60e9faf1de47904b",
+        "size": 1055669623,
+        "url": "https://github.com/Exynos7870-labs/lineage_release/releases/download/a3y17lte-24_R1/lineage-24.0-20261227-UNOFFICIAL-a3y17lte.zip"
       }
     ],
     "type": "UNOFFICIAL",
