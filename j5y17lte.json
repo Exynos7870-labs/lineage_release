@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1798389190,
+    "datetime": 1798401560,
     "files": [
       {
         "filename": "lineage-24.0-20261227-UNOFFICIAL-j5y17lte.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:366,metadata.pb:503:284",
-        "sha256": "84021f806c03c66ba61ce41e9bd0528267d01584d419dd69f1afff35ec0c66d6",
-        "size": 1045701586,
+        "sha256": "08e0052334ce7b70686fb5b5c4831110b39745bcca9234e87c4bfcd211c3928e",
+        "size": 1045675684,
         "url": "https://github.com/Exynos7870-labs/lineage_release/releases/download/j5y17lte-24_R1/lineage-24.0-20261227-UNOFFICIAL-j5y17lte.zip"
       }
     ],
