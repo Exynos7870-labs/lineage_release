@@ -1,2 +1,2 @@
-# lineage_release 22.2
+# lineage_release 24.0
 releaes for exynos7870 ota
